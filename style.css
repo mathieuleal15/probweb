@@ -50,17 +50,21 @@ figure {
 }
 
 h2, h3 {
-    color: skyblue; 
+    color: gold; 
 }
 footer {
     text-align: center;
     padding: 20px;
     margin-top: 50px;
-    background-color: skyblue; 
+    background-color: green; 
 }
 
 footer a {
     color :black;
     text-decoration: none;
  
+}
+nav a#quizz{
+    color: red;
+    text-decoration: none;
 }

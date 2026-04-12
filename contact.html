@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="fr"> 
+    <head> 
+        <meta charset="utf-8">
+        <title>Contact</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body> 
+        <header><h1>Nous contacter</h1></header>
+        <nav>
+            <ul><li><a href="index.html">Retour à l'accueil</a></li></ul>
+        </nav>
+
+        <main>
+            <div class="colonne">
+                <form action="contact-resultat.php" method="GET">
+                    <label>Pseudo :</label><br>
+                    <input type="text" name="pseudo" required><br><br>
+
+                    <label>Email :</label><br>
+                    <input type="email" name="email" required><br><br>
+
+                    <label>Catégorie préférée :</label><br>
+                    <input type="radio" name="categorie" value="bio" required> La Biographie<br>
+                    <input type="radio" name="categorie" value="palmares" required> Le Palmarès<br>
+                    <input type="radio" name="categorie" value="fortune" required> La Fortune<br><br>
+
+                    <label>Recevoir la newsletter ?</label><br>
+                    <input type="radio" name="newsletter" value="oui" onclick="afficherFrequence()" required> Oui
+                    <input type="radio" name="newsletter" value="non" onclick="cacherFrequence()" required checked> Non<br><br>
+
+                    <div id="bloc-frequence" style="display: none;">
+                        <label>Fréquence :</label>
+                        <select name="frequence">
+                            <option value="jour">Tous les jours</option>
+                            <option value="semaine">Toutes les semaines</option>
+                        </select><br><br>
+                    </div>
+
+                    <input type="submit" value="Envoyer">
+                </form>
+            </div>
+        </main>
+
+        <script>
+            // Fonctions ultra simples pour cacher ou montrer la liste déroulante
+            function afficherFrequence() {
+                document.getElementById('bloc-frequence').style.display = 'block';
+            }
+            function cacherFrequence() {
+                document.getElementById('bloc-frequence').style.display = 'none';
+            }
+        </script>
+    </body>
+</html>
