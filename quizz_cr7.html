@@ -2,12 +2,13 @@
 <html lang="fr"> 
     <head> 
         <meta charset="utf-8">
-        <title>Le goat du football</title>
+        <title>Quizz CR7</title>
         <link rel="stylesheet" href="style.css">
+        <script src="dyna.js"></script>
     </head>
     <body> 
         <header>
-            <h1>Le meilleur footballeur du monde</h1>
+            <h1>Testes tes connaissances !</h1>
         </header>
 
         <nav>
@@ -20,11 +21,44 @@
         </nav>
 
         <main>
-            <h2>VOICI UN PETIT QUIZZ SUR CR7</h2>
+            <div class="colonne">
+                <h2>Le Quizz du GOAT</h2>
+                
+                <p>Ton score total : <strong id="affichage-score" style="color: skyblue; font-size: 24px;">0</strong></p>
+
+                <div style="margin-bottom: 20px;">
+                    <p>1. CR7 a-t-il déjà joué pour le PSG ?</p>
+                    <button onclick="question1('oui')">Oui</button>
+                    <button onclick="question1('non')">Non</button>
+                    <p id="message1"></p> </div>
+
+                <div style="margin-bottom: 20px;">
+                    <p>2. A-t-il remporté l'Euro 2016 avec le Portugal ?</p>
+                    <button onclick="question2('oui')">Oui</button>
+                    <button onclick="question2('non')">Non</button>
+                    <p id="message2"></p>
+                </div>
+
+                <div style="margin-bottom: 20px;">
+                    <p>3. Est-il né sur la petite île de Madère ?</p>
+                    <button onclick="question3('oui')">Oui</button>
+                    <button onclick="question3('non')">Non</button>
+                    <p id="message3"></p>
+                </div>
+            </div>
+
+            <div class="colonne">
+                <h2>La Devinette</h2>
+                <form action="devinette.php" method="POST">
+                    <label>Combien de Ligues des Champions CR7 a-t-il gagnées ?</label><br><br>
+                    <input type="number" name="chiffre" required>
+                    <input type="submit" value="Tenter ma chance">
+                </form>
+            </div>
         </main>
 
         <footer>
-            <p>&copy; 2026 - Site Fan de CR7 | <a href="contact-resultat.php">Nous contacter</a></p>
+            <p>&copy; 2026 - Site Fan de CR7 | <a href="contact.html">Nous contacter</a></p>
         </footer>
     </body>
 </html>
