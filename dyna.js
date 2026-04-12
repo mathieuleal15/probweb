@@ -53,3 +53,4 @@ function question3(choix) {
         document.getElementById("message3").style.color = "red";
     }
 }
+
