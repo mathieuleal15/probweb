@@ -1,3 +1,7 @@
+<?php
+require_once 'outil.php';
+?>
+
 <!DOCtype HTML>
 <html lang="fr">
 <head>
