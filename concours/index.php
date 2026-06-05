@@ -1,1 +1,15 @@
+<!DOCtype HTML>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Questionnaire simple</title>
+</heada>
+<body>
+    <h1>Questionnaire simple</h1>
+    
+    
+</body>
 
+
+</html>

@@ -21,3 +21,8 @@ CREATE TABLE question (
      ("Le papier est plus solide que le béton ?", 60, FALSE),
      ("Les chaises permettent de s'assoir ?", 30, TRUE),
      ("1 euros c'est beaucoup d'argent ?", 15, FALSE);
+
+CREATE USER panini@localhost IDENTIFIED BY 'youpi';
+
+GRANT ALL ON structure.* TO panini@localhost
+SHOW GRANTS FOR panini@localhost;
