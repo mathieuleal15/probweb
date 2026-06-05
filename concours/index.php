@@ -11,6 +11,7 @@ require_once 'outil.php';
 </heada>
 <body>
     <h1>Questionnaire simple</h1>
+    <p><a href="hasard.php">Une question au hasard</a></p>
     
     
 </body>
