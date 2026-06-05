@@ -20,6 +20,7 @@ $questions = $requete->fetchAll(PDO::FETCH_ASSOC);
             <th>ID</th>
             <th>Questions</th>
             <th>Points</th>
+            <th>Réponse</th>
         </tr>
 
         <?php foreach ($questions as $q): ?>
@@ -27,6 +28,7 @@ $questions = $requete->fetchAll(PDO::FETCH_ASSOC);
                 <td><?php echo $q['nbr_question'];?></td>
                 <td><?php echo $q['question'];?></td>
                 <td><?php echo $q['points'];?></td>
+                <td><?php echo $q['reponse'] ? 'Oui' : 'Non';?></td>
             </tr>
         <?php endforeach; ?>
     </table>
